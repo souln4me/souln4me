@@ -12,16 +12,19 @@
 <br/>
 
 <p>
-  Hello! I'm <b>Nicolás</b>, a Computer Science and Engineering student at Universidad Andrés Bello, Chile.
-  I'm passionate about software development, technology, and continuous learning, with experience in full-stack web and mobile development.
+  Hello! I'm <b>Nicolás</b>, a Civil Engineering in Computer Science student at Universidad Andrés Bello, Chile.
+</p>
+
+<p>
+  I'm a technology enthusiast with a strong interest in Linux, free and open-source software, and artificial intelligence. I enjoy exploring new technologies, experimenting with different tools, and learning how to build solutions through AI-assisted development.
 </p>
 
 <br/>
 
 <p align="center">
-  <em><b>Computer Science & Engineering Student</b></em><br/>
-  <em><b>Full-Stack & Mobile Development</b></em><br/>
-  <em><b>Linux & Open Source Enthusiast</b></em><br/>
+  <em><b>Technology & Linux Enthusiast</b></em><br/>
+  <em><b>Free & Open-Source Software</b></em><br/>
+  <em><b>AI-Assisted Development</b></em><br/>
 </p>
 
 <br/>
