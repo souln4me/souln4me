@@ -1,11 +1,9 @@
 <img src="https://github.com/user-attachments/assets/43d034e1-bc93-4e3a-90df-8d3453565cef" width="100%">
 
 <p align="center">
-  <a href="mailto:n.cabreravaldivia@uandresbello.edu">
-    <img src="./assets/contact.svg" alt="Contact me" />
-  </a>
-  <br/>
-  <sub>n.cabreravaldivia@uandresbello.edu</sub>
+  <a href="mailto:n.cabreravaldivia@uandresbello.edu"><img src="./assets/contact.svg" align="middle" alt="Contact me" /></a>
+  &nbsp;
+  <sub>「 n.cabreravaldivia@uandresbello.edu 」</sub>
 </p>
 
 <br>
@@ -30,9 +28,9 @@
 <br/>
 
 <p align="center">
-  <em><b>Technology & Linux Enthusiast</b></em><br/>
-  <em><b>Free & Open-Source Software</b></em><br/>
-  <em><b>AI-Assisted Development</b></em><br/>
+  <em><b>── Technology & Linux Enthusiast ──</b></em><br/>
+  <em><b>── Free & Open-Source Software ──</b></em><br/>
+  <em><b>── AI-Assisted Development ──</b></em>
 </p>
 
 <br/>
