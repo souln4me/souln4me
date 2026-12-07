@@ -10,7 +10,7 @@
 
 <br>
 
-<h2 align="center"> <em>👨‍💻 About me </em></h2>
+<h2 align="center"><em>☾ ── About me ── ☽</em></h2>
 
 <img src="https://github.com/user-attachments/assets/374e822a-4a05-42dd-b99e-5f5e47601421" width="250" align="right" style="margin-left: 20px;" />  
 <br/>
@@ -31,17 +31,17 @@
 <br/>
 <br/>
 
-<h2 align="center"><em>⚙️ Technologies</em></h2>
+<h2 align="center"><em>⟡ ── Technologies ── ⟡</em></h2>
 
 <p align="center">
-  <em><b>Languages</b></em><br/>
+  <em><b>「 Languages 」</b></em><br/>
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
 <p align="center">
-  <em><b>Frontend & Mobile</b></em><br/>
+  <em><b>「 Frontend & Mobile 」</b></em><br/>
   <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white" />
@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  <em><b>Backend & Databases</b></em><br/>
+  <em><b>「 Backend & Databases 」</b></em><br/>
   <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
@@ -58,7 +58,7 @@
 </p>
 
 <p align="center">
-  <em><b>Tools & Environments</b></em><br/>
+  <em><b>「 Tools & Environments 」</b></em><br/>
   <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
@@ -67,13 +67,13 @@
 </p>
 
 <p align="center">
-  <em><b>Currently Learning</b></em><br/>
+  <em><b>「 Currently Learning 」</b></em><br/>
   <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge" />
 </p>
 
 <br/>
 
-<h2 align="center"> <em>💼 Featured Projects</em></h2>
+<h2 align="center"><em>◇ ── Featured Projects ── ◇</em></h2>
 
 > ### 🚛 [Transportes Villena](https://transportesvillena.cl) 
 > **Corporate Landing Page & Infrastructure** <br>
@@ -102,8 +102,8 @@
 
 <br>
 
-<h2 align="center"><em>📈 Statistics</em></h2>
+<h2 align="center"><em>⌘ ── Statistics ── ⌘</em></h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=souln4me&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BEBEBE&icon_color=FFFFFF" />
+  <img src="https://github-readme-stats-vercel.zcy.dev/api?username=souln4me&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BEBEBE&icon_color=FFFFFF" alt="GitHub Statistics" />
 </p>
