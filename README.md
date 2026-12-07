@@ -16,38 +16,62 @@
 <br/>
 
 <p>
-  Hello! I'm <b>Nicolás</b>, a 5th-year Civil Engineering Computer Science student. I consider myself a developer in constant growth, building good habits, and continuous personal development.
+  Hello! I'm <b>Nicolás</b>, a Computer Science and Engineering student at Universidad Andrés Bello, Chile.
+  I'm passionate about software development, technology, and continuous learning, with experience in full-stack web and mobile development.
 </p>
 
 <br/>
 
 <p align="center">
-  <em><b>Studying at UNAB</b></em> <br/>
-  <em><b>Comfortable with frontend technology</b></em> <br/>
-  <em><b>Learning variety of tools </b></em> <br/>
-  <em><b></b></em> <br/>
+  <em><b>Computer Science & Engineering Student</b></em><br/>
+  <em><b>Full-Stack & Mobile Development</b></em><br/>
+  <em><b>Linux & Open Source Enthusiast</b></em><br/>
 </p>
 
 <br/>
 <br/>
 
-<h2 align="center"> <em>⚙️ Technologies</em></h2>
+<h2 align="center"><em>⚙️ Technologies</em></h2>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" />
-  <br>
+  <em><b>Languages</b></em><br/>
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-<br>
+<p align="center">
+  <em><b>Frontend & Mobile</b></em><br/>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white" />
+</p>
+
+<p align="center">
+  <em><b>Backend & Databases</b></em><br/>
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+<p align="center">
+  <em><b>Tools & Environments</b></em><br/>
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
+
+<p align="center">
+  <em><b>Currently Learning</b></em><br/>
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge" />
+</p>
+
+<br/>
 
 <h2 align="center"> <em>💼 Featured Projects</em></h2>
 
@@ -60,7 +84,12 @@
 
 <br>
 
-### [Punto Paz Salud App]
+> ### 🏥 [Punto Paz Salud App](https://github.com/souln4me/IDS_FRO-Salud-App)
+> **Full-Stack Mobile Development** <br>
+> <sub>*Status: 🔓 Public Repository | 🎓 Academic Project*</sub><br>
+> Led a team of six developers in the development of a mobile healthcare application, integrating patient management, appointment scheduling, clinical assessment, and secure role-based authentication through a RESTful API. <br>
+> <br>
+> <img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" />
 
 <br>
 
@@ -73,7 +102,8 @@
 
 <br>
 
-<h2 align="center"> <em>📈 Statistics</em></h2>
+<h2 align="center"><em>📈 Statistics</em></h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=souln4me&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-readme-stats.vercel.app/api?username=souln4me&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BEBEBE&icon_color=FFFFFF" />
 </p>
