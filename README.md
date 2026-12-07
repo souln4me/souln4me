@@ -1,5 +1,11 @@
 <img src="https://github.com/user-attachments/assets/43d034e1-bc93-4e3a-90df-8d3453565cef" width="100%">
 
+<p align="center">
+  <a href="mailto:n.cabreravaldivia@uandresbello.edu">
+    <img src="https://img.shields.io/badge/Contact-000000?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" />
+  </a>
+</p>
+
 <br>
 
 <h3 align="center">
