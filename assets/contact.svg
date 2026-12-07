@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" viewBox="0 0 130 28">
+  <rect width="130" height="28" fill="#000000"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.4">
+    <rect x="12" y="8" width="17" height="12" rx="1.5"/>
+    <path d="M12 9 L20.5 15 L29 9"/>
+  </g>
+  <text x="80" y="18"
+        fill="#FFFFFF"
+        font-family="Verdana, sans-serif"
+        font-size="10"
+        font-weight="bold"
+        letter-spacing="2"
+        text-anchor="middle">CONTACT</text>
+</svg>
