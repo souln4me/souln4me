@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="mailto:n.cabreravaldivia@uandresbello.edu">
-    <img src="https://img.shields.io/badge/-CONTACT-000000?style=for-the-badge&logo=gmail&logoColor=white&v=2" alt="Contact" />
+    <img src="./assets/contact.svg" alt="Contact me" />
   </a>
 </p>
 
