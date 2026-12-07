@@ -104,7 +104,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:AAAAAA,100:0D1117&height=2" width="70%" />
 </h3>
 
-> <img src="URL_DEL_LOGO" width="110" align="right" alt="Punto Paz Logo" />
+> <img src="./assets/puntopaz.png" width="120" align="right" alt="Punto Paz" />
 >
 > ### 🏥 [Punto Paz Salud App](https://github.com/souln4me/IDS_FRO-Salud-App)
 > **Full-Stack Mobile Development** <br>
@@ -115,7 +115,7 @@
 
 <br>
 
-> <img src="URL_DEL_LOGO" width="110" align="right" alt="Punto Paz Logo" />
+> <img src="./assets/villena.png" width="120" align="right" alt="Transportes Villena" />
 >
 > ### 🚛 [Transportes Villena](https://transportesvillena.cl) 
 > **Corporate Landing Page & Infrastructure** <br>
@@ -126,13 +126,13 @@
 
 <br>
 
-> <img src="URL_DEL_LOGO" width="110" align="right" alt="Punto Paz Logo" />
+> <img src="./assets/bigbite.png" width="120" align="right" alt="Big Bite" />
 >
 > ### 🍔 [Big Bite](https://github.com/souln4me/BigBite-DWM) 
 > **Full-Stack Web Development** <br>
-> <sub>*Status: 🔓 Public Repository*</sub><br>
+> <sub>*Status: 🔓 Public Repository | 🎓 Academic Project*</sub><br>
 > Developed a robust web application architecture integrating a backend runtime environment with a NoSQL database and a responsive frontend interface. <br>
 > <br>
 > <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" />
 
-<br>
+<br clear="all"/>
