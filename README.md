@@ -4,6 +4,8 @@
   <a href="mailto:n.cabreravaldivia@uandresbello.edu">
     <img src="./assets/contact.svg" alt="Contact me" />
   </a>
+  <br/>
+  <sub>n.cabreravaldivia@uandresbello.edu</sub>
 </p>
 
 <br>
