@@ -117,9 +117,9 @@
 > <img src="./assets/puntopaz.png" width="120" align="right" alt="Punto Paz" />
 >
 > ### 🏥 [Punto Paz Salud App](https://github.com/souln4me/PuntoPaz-Salud-App)
-> **Full-Stack Mobile Development** <br>
-> <sub>*Status: 🔓 Public Repository | 🎓 Academic Project*</sub><br>
-> Led a team of six developers in the development of a mobile healthcare application, integrating patient management, appointment scheduling, clinical assessment, and secure role-based authentication through a RESTful API. <br>
+> **Full-Stack Mobile Healthcare Application** <br>
+> <sub>*Status: 🔓 Public Academic Version | 🤝 Real-World Client Project*</sub><br>
+> Led a six-member development team in designing and developing a mobile healthcare application for a real-world client as part of a Software Engineering course. The application integrates patient management, appointment scheduling, clinical assessments, and role-based authentication through a RESTful API. <br>
 > <br>
 > <img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" />
 
