@@ -140,7 +140,7 @@
 >
 > ### 🍔 [Big Bite](https://github.com/souln4me/BigBite)
 > **Full-Stack Restaurant Management System** <br>
-> <sub>*Status: 🔓 Public Repository | 🎓 Academic Project*</sub><br>
+> <sub>*Status: 🔓 Public Repository | 🎓 Individual Academic Project*</sub><br>
 > Developed a full-stack restaurant management application featuring a product catalog, shopping cart, order processing, inventory management, and administrative dashboards, powered by a GraphQL API and MongoDB. <br>
 > <br>
 > <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/GraphQL-000000?style=flat-square&logo=graphql&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
