@@ -13,7 +13,6 @@
   <br>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:AAAAAA,100:0D1117&height=2" width="70%" />
 </h3>
-<br/>
 
 <img src="https://github.com/user-attachments/assets/374e822a-4a05-42dd-b99e-5f5e47601421" width="220" align="right" alt="Animated Cube"/>
 
@@ -34,8 +33,6 @@
 </p>
 
 <br clear="all"/>
-
-<br/>
 
 <table width="100%">
 <tr>
@@ -100,7 +97,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats-vercel.zcy.dev/api/top-langs/?username=souln4me&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BEBEBE" alt="Most Used Languages" />
+  <img width="100%" src="https://github-readme-stats-vercel.zcy.dev/api/top-langs/?username=souln4me&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BEBEBE&hide=jupyter%20notebook" alt="Most Used Languages" />
 </p>
 
 </td>
