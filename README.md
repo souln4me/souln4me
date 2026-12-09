@@ -17,6 +17,11 @@
 <img src="https://github.com/user-attachments/assets/374e822a-4a05-42dd-b99e-5f5e47601421" width="250" align="right" hspace="20" /> 
 <br/>
 
+
+<table width="100%">
+<tr>
+<td width="70%" valign="middle">
+
 <p>
   Hello! I'm <b>Nicolás</b>, a Civil Engineering in Computer Science student at Universidad Andrés Bello, Chile.
 </p>
@@ -33,7 +38,17 @@
   <em><b>── AI-Assisted Development ──</b></em>
 </p>
 
+</td>
+<td width="30%" align="center" valign="middle">
+
+<img src="https://github.com/user-attachments/assets/374e822a-4a05-42dd-b99e-5f5e47601421" width="250" alt="Animated Cube"/>
+
+</td>
+</tr>
+</table>
+
 <br/>
+
 <br/>
 
 <table width="100%">
