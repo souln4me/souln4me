@@ -118,8 +118,8 @@
 >
 > ### 🏥 [Punto Paz Salud App](https://github.com/souln4me/PuntoPaz-Salud-App)
 > **Full-Stack Mobile Healthcare Application** <br>
-> <sub>*Status: 🔓 Public Academic Version | 🤝 Real-World Client Project*</sub><br>
-> Led a six-member development team in designing and developing a mobile healthcare application for a real-world client as part of a Software Engineering course. The application integrates patient management, appointment scheduling, clinical assessments, and role-based authentication through a RESTful API. <br>
+> <sub>*Status: 🎓 Final Academic Version | 🤝 Real-World Client Project*</sub><br>
+> Led a six-member team in developing a mobile healthcare system for a real-world client, integrating clinical records, appointment scheduling, treatment monitoring, and role-based access. <br>
 > <br>
 > <img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" />
 
@@ -141,7 +141,7 @@
 > ### 🍔 [Big Bite](https://github.com/souln4me/BigBite)
 > **Full-Stack Restaurant Management System** <br>
 > <sub>*Status: 🔓 Public Repository | 🎓 Individual Academic Project*</sub><br>
-> Developed a full-stack restaurant management application featuring a product catalog, shopping cart, order processing, inventory management, and administrative dashboards, powered by a GraphQL API and MongoDB. <br>
+> Independently developed a full-stack restaurant management system featuring a product catalog, shopping cart, order processing, inventory management, and a GraphQL API. <br>
 > <br>
 > <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/GraphQL-000000?style=flat-square&logo=graphql&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
 
