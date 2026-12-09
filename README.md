@@ -13,8 +13,6 @@
   <br>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:AAAAAA,100:0D1117&height=2" width="70%" />
 </h3>
-
-<img src="https://github.com/user-attachments/assets/374e822a-4a05-42dd-b99e-5f5e47601421" width="250" align="right" hspace="20" /> 
 <br/>
 
 
